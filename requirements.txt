@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+PyMuPDF
+python-docx
+spacy
+rapidfuzz
+pdf2image 
+pytesseract 
+pillow
+groq 
+python-multipart
